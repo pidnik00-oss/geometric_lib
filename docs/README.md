@@ -25,5 +25,17 @@ Example: `square.area(3)`
 Example: `square.perimeter(3)`
 
 ## History
-- `8ba9aeb` — added circle.py and square.py.
-- Documentation was added to the project.
+- `8ba9aeb` — Добавлены circle.py и square.py.
+- `d078c8d` — Добавил документацию в проект
+- Добавлены Юнит тесты для квадрата и круга
+
+## Unit tests
+
+Тесты могут проверить:
+- Площадь и периметр круга.
+- Площадь и периметр квадрата.
+- Нулевые радиус и сторона.
+
+Чтоб тесты запустить:
+
+`python -m unittest -v`
